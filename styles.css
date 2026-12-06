@@ -446,6 +446,23 @@ h2 {
   margin-bottom: 0;
 }
 
+.post-image {
+  margin: 1.25rem 0;
+}
+
+.post-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.post-image figcaption {
+  padding-top: 0.55rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
 .post-number {
   padding-top: 0.2rem;
   color: #aab4ad;
