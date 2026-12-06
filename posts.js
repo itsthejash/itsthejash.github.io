@@ -9,6 +9,13 @@ const posts = [
       "It is easy to let a day fill up before you have decided what it is for. Messages, small tasks, and well-meaning requests all have a way of arriving with their own sense of urgency.",
       "Lately, I have been trying to begin with one question: what would make today feel well spent? I write down one meaningful task, give it my clearest hour, and let the rest of the day find its shape around it.",
       "It is not a perfect system. It is a small reminder that attention is something we can choose to give."
+    ],
+    images: [
+      {
+        src: "images/quiet-desk.svg",
+        alt: "An open notebook and cup on a desk beside a sunny window.",
+        caption: "A calm corner for focused work."
+      }
     ]
   },
   {
