@@ -1,14 +1,14 @@
 :root {
   color-scheme: light;
-  --ink: #17211d;
-  --muted: #65716b;
-  --line: #e4e9e4;
-  --paper: #f7f8f5;
-  --white: #fff;
-  --green: #245c45;
-  --green-dark: #194733;
-  --mint: #e8f0e9;
-  --orange: #e7a36f;
+  --ink: #28231f;
+  --muted: #756c62;
+  --line: #e8dfd4;
+  --paper: #f8f4ed;
+  --white: #fffdf9;
+  --green: #59664d;
+  --green-dark: #414735;
+  --mint: #f1e9dd;
+  --orange: #c98155;
   --font-body: "Avenir Next", Avenir, "Segoe UI", sans-serif;
   --font-display: "Avenir Next", Avenir, "Segoe UI", sans-serif;
 }
@@ -144,7 +144,7 @@ summary:focus-visible {
   height: 7px;
   margin-right: 0.5rem;
   border-radius: 50%;
-  background: #79a987;
+  background: #929b75;
   vertical-align: 1px;
 }
 
@@ -240,7 +240,7 @@ h1 {
   position: absolute;
   width: 190px;
   height: 190px;
-  border: 1px solid rgba(36, 92, 69, 0.14);
+  border: 1px solid rgba(89, 102, 77, 0.14);
   border-radius: 50%;
   content: "";
 }
@@ -472,7 +472,7 @@ h2 {
 }
 
 .contact-section .eyebrow {
-  color: #b8cdbf;
+  color: #d3c9b8;
 }
 
 .contact-section h2 {
@@ -482,7 +482,7 @@ h2 {
 
 .contact-section p:not(.eyebrow) {
   margin-bottom: 0;
-  color: #d3dfd7;
+  color: #e4ddd1;
 }
 
 .contact-links {
@@ -500,12 +500,6 @@ h2 {
   min-height: 86px;
   align-items: center;
   justify-content: space-between;
-}
-
-.site-footer p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 0.78rem;
 }
 
 .back-to-top {
@@ -641,9 +635,6 @@ h2 {
     min-height: 76px;
   }
 
-  .site-footer p {
-    font-size: 0.68rem;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

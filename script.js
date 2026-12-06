@@ -60,5 +60,3 @@ function createPost(post, index) {
 if (postList && Array.isArray(posts)) {
   posts.forEach((post, index) => postList.append(createPost(post, index)));
 }
-
-document.querySelector("#current-year").textContent = String(new Date().getFullYear());
