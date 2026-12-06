@@ -9,6 +9,60 @@ function formatDate(dateString) {
   }).format(date);
 }
 
+function getSafeImageSource(source) {
+  if (typeof source !== "string" || !source.trim()) return null;
+
+  const value = source.trim();
+  if (value.startsWith("//") || (/^[a-z][a-z\d+.-]*:/i.test(value) && !/^https:/i.test(value))) {
+    return null;
+  }
+
+  try {
+    const url = new URL(value, document.baseURI);
+    if (url.protocol === "https:" && !url.username && !url.password) return url.href;
+    if (url.origin === window.location.origin) return url.href;
+  } catch {
+    return null;
+  }
+
+  return null;
+}
+
+function createPostImage(image, postTitle) {
+  if (!image || typeof image !== "object" || typeof image.alt !== "string") {
+    console.error(`Skipping an image in "${postTitle}": provide an image object with alt text.`);
+    return null;
+  }
+
+  const source = getSafeImageSource(image.src);
+  if (!source) {
+    console.error(`Skipping an image in "${postTitle}": src must be a local path or HTTPS URL.`);
+    return null;
+  }
+  if (image.caption !== undefined && typeof image.caption !== "string") {
+    console.error(`Skipping an image in "${postTitle}": caption must be text.`);
+    return null;
+  }
+
+  const figure = document.createElement("figure");
+  figure.className = "post-image";
+
+  const element = document.createElement("img");
+  element.src = source;
+  element.alt = image.alt;
+  element.loading = "lazy";
+  element.decoding = "async";
+  figure.append(element);
+
+  if (image.caption) {
+    const caption = document.createElement("figcaption");
+    caption.textContent = image.caption;
+    figure.append(caption);
+  }
+
+  return figure;
+}
+
 function createPost(post, index) {
   const article = document.createElement("article");
   article.className = "post-card";
@@ -45,6 +99,14 @@ function createPost(post, index) {
     paragraph.textContent = text;
     body.append(paragraph);
   });
+  if (post.images !== undefined && !Array.isArray(post.images)) {
+    console.error(`Skipping images in "${post.title}": images must be an array.`);
+  } else {
+    (post.images || []).forEach((image) => {
+      const figure = createPostImage(image, post.title);
+      if (figure) body.append(figure);
+    });
+  }
   details.append(summary, body);
   content.append(title, excerpt, details);
 
