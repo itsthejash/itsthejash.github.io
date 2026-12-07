@@ -127,10 +127,6 @@ summary:focus-visible {
   padding-bottom: 6rem;
 }
 
-.hero-copy {
-  width: 100%;
-}
-
 .eyebrow {
   margin: 0 0 1.25rem;
   color: var(--muted);
@@ -162,7 +158,6 @@ h2 {
 }
 
 h1 {
-  max-width: 700px;
   margin-bottom: 1.4rem;
   font-size: clamp(2.7rem, 5.5vw, 4.65rem);
   font-weight: 600;
@@ -171,7 +166,6 @@ h1 {
 }
 
 .hero-intro {
-  max-width: 600px;
   margin-bottom: 2rem;
   color: var(--muted);
   font-size: 1.08rem;
@@ -186,6 +180,7 @@ h1 {
 }
 
 .hero-actions {
+  width: 100%;
   display: flex;
   align-items: center;
   flex-wrap: wrap;
