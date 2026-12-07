@@ -127,6 +127,10 @@ summary:focus-visible {
   padding-bottom: 6rem;
 }
 
+.hero-copy {
+  width: 100%;
+}
+
 .eyebrow {
   margin: 0 0 1.25rem;
   color: var(--muted);
@@ -460,10 +464,6 @@ h2 {
     grid-template-columns: 1fr;
     padding-top: 4.4rem;
     padding-bottom: 5.6rem;
-  }
-
-  .hero-copy {
-    max-width: 650px;
   }
 
   .scroll-cue {
