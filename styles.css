@@ -4,11 +4,33 @@
   --muted: #a4b2a7;
   --line: #334238;
   --paper: #090e0b;
-  --panel: #0e1510;
+  --panel: rgba(14, 21, 16, 0.88);
   --green: #84f5a1;
   --green-dark: #4fc979;
   --amber: #e8b56e;
+  --grid: rgba(132, 245, 161, 0.025);
+  --glow: rgba(132, 245, 161, 0.12);
+  --status-glow: rgba(132, 245, 161, 0.55);
+  --amber-underline: rgba(232, 181, 110, 0.55);
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --ink: #17241b;
+    --muted: #46594b;
+    --line: #b7c8ba;
+    --paper: #f1f5f0;
+    --panel: rgba(226, 236, 226, 0.94);
+    --green: #176b36;
+    --green-dark: #285d3b;
+    --amber: #82500a;
+    --grid: rgba(23, 72, 39, 0.045);
+    --glow: transparent;
+    --status-glow: rgba(23, 107, 54, 0.22);
+    --amber-underline: rgba(130, 80, 10, 0.5);
+  }
 }
 
 * {
@@ -24,8 +46,8 @@ body {
   margin: 0;
   background-color: var(--paper);
   background-image:
-    linear-gradient(rgba(132, 245, 161, 0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(132, 245, 161, 0.025) 1px, transparent 1px);
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
   background-size: 40px 40px;
   color: var(--ink);
   font-family: var(--font-mono);
@@ -138,7 +160,7 @@ summary:focus-visible {
   margin-right: 0.5rem;
   border-radius: 50%;
   background: var(--green);
-  box-shadow: 0 0 8px rgba(132, 245, 161, 0.55);
+  box-shadow: 0 0 8px var(--status-glow);
   vertical-align: 1px;
 }
 
@@ -160,7 +182,7 @@ h1 {
   font-weight: 600;
   letter-spacing: -0.07em;
   line-height: 1.16;
-  text-shadow: 0 0 24px rgba(132, 245, 161, 0.12);
+  text-shadow: 0 0 24px var(--glow);
 }
 
 .hero-intro {
@@ -173,7 +195,7 @@ h1 {
 .placeholder {
   color: var(--amber);
   text-decoration: underline;
-  text-decoration-color: rgba(232, 181, 110, 0.55);
+  text-decoration-color: var(--amber-underline);
   text-underline-offset: 3px;
 }
 
@@ -288,7 +310,7 @@ h2 {
   gap: 1.5rem;
   padding: 1.5rem 1.4rem;
   border: 1px solid var(--line);
-  background: rgba(14, 21, 16, 0.88);
+  background: var(--panel);
 }
 
 .post-meta {
