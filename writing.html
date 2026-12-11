@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f1f5f0" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#17201a" media="(prefers-color-scheme: dark)">
+    <meta name="description" content="The writing and photo archive of Josh Hartman.">
+    <title>Josh Hartman — Writing</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="page-nav" aria-label="Primary navigation">
+      <a href="index.html">About</a>
+    </nav>
+    <main id="main">
+      <section class="writing-section page-width" id="writing" aria-labelledby="writing-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-eyebrow">Notes &amp; ideas</p>
+            <h2 id="writing-title">A few things I’ve been thinking about.</h2>
+          </div>
+          <p class="section-description">Occasional notes on making, learning, and paying attention.</p>
+        </div>
+        <div class="post-error" id="post-error" role="alert" hidden></div>
+        <div class="post-list" id="post-list"></div>
+        <nav class="post-pagination" id="post-pagination" aria-label="Post pagination" hidden>
+          <button type="button" id="previous-page" aria-controls="post-list" disabled>Previous</button>
+          <p class="post-page-status" id="page-status" role="status" aria-live="polite" aria-atomic="true"></p>
+          <button type="button" id="next-page" aria-controls="post-list" disabled>Next</button>
+        </nav>
+        <noscript><p class="no-script">Turn on JavaScript to read the archive posts on this page.</p></noscript>
+      </section>
+    </main>
+  </body>
+</html>

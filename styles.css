@@ -1,10 +1,10 @@
 :root {
   color-scheme: dark;
   --ink: #e4eee6;
-  --muted: #a4b2a7;
-  --line: #334238;
-  --paper: #090e0b;
-  --panel: rgba(14, 21, 16, 0.88);
+  --muted: #b8c5bb;
+  --line: #66796c;
+  --paper: #17201a;
+  --panel: rgba(36, 49, 39, 0.88);
   --green: #84f5a1;
   --green-dark: #4fc979;
   --amber: #e8b56e;
@@ -66,8 +66,7 @@ button:focus-visible {
   border-radius: 2px;
 }
 
-.page-width,
-.site-header {
+.page-width {
   width: min(1120px, calc(100% - 3rem));
   margin-inline: auto;
 }
@@ -88,44 +87,42 @@ button:focus-visible {
   transform: translateY(0);
 }
 
-.site-header {
-  display: flex;
-  min-height: 90px;
-  align-items: center;
-  justify-content: space-between;
-  border-bottom: 1px solid var(--line);
+.page-nav {
+  position: absolute;
+  top: 1.25rem;
+  right: max(1.5rem, calc((100% - 1120px) / 2));
+  z-index: 3;
 }
 
-.accent {
+.page-nav a {
+  color: var(--green);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page-nav a::before {
   color: var(--amber);
+  content: "[";
 }
 
-.site-header nav {
-  display: flex;
-  align-items: center;
-  gap: clamp(1.25rem, 3vw, 2.7rem);
+.page-nav a::after {
+  color: var(--amber);
+  content: "]";
 }
 
-.site-header nav a,
+.page-nav a:hover {
+  color: var(--ink);
+}
+
 .text-link {
   font-size: 0.82rem;
   font-weight: 600;
   text-decoration: none;
 }
 
-.site-header nav a:hover,
 .text-link:hover {
   color: var(--green);
-}
-
-.site-header nav a::before {
-  color: var(--green-dark);
-  content: "[";
-}
-
-.site-header nav a::after {
-  color: var(--green-dark);
-  content: "]";
 }
 
 .hero {
@@ -190,53 +187,12 @@ h1 {
   gap: 1.1rem 1.75rem;
 }
 
-.button {
-  display: inline-flex;
-  min-height: 48px;
-  align-items: center;
-  justify-content: center;
-  gap: 0.7rem;
-  padding: 0.65rem 1.1rem;
-  border: 1px solid var(--green);
-  font-size: 0.85rem;
-  font-weight: 700;
-  text-decoration: none;
-  transition: background-color 160ms ease, color 160ms ease;
-}
-
-.button:hover {
-  background: var(--green);
-  color: var(--paper);
-}
-
-.button-primary {
-  background: var(--green);
-  color: var(--paper);
-}
-
-.button-primary:hover {
-  background: transparent;
-  color: var(--green);
-}
-
 .text-link span {
   margin-left: 0.25rem;
   color: var(--amber);
 }
 
-.scroll-cue {
-  position: absolute;
-  bottom: 1.5rem;
-  left: 0;
-  color: var(--muted);
-  font-size: 0.75rem;
-  text-decoration: none;
-}
 
-.scroll-cue span {
-  padding-right: 0.4rem;
-  color: var(--green);
-}
 
 .section-eyebrow {
   margin-bottom: 1.2rem;
@@ -456,13 +412,8 @@ h2 {
 }
 
 @media (max-width: 760px) {
-  .page-width,
-  .site-header {
+  .page-width {
     width: min(100% - 2.5rem, 600px);
-  }
-
-  .site-header {
-    min-height: 76px;
   }
 
   .hero {
@@ -470,10 +421,6 @@ h2 {
     grid-template-columns: 1fr;
     padding-top: 4.4rem;
     padding-bottom: 5.6rem;
-  }
-
-  .scroll-cue {
-    bottom: 1.4rem;
   }
 
   .writing-section {
@@ -493,17 +440,8 @@ h2 {
 }
 
 @media (max-width: 520px) {
-  .page-width,
-  .site-header {
+  .page-width {
     width: calc(100% - 2rem);
-  }
-
-  .site-header nav {
-    gap: 0.65rem;
-  }
-
-  .site-header nav a {
-    font-size: 0.69rem;
   }
 
   .hero {

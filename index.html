@@ -5,49 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="#f1f5f0" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#090e0b" media="(prefers-color-scheme: dark)">
-    <meta name="description" content="The personal website and notes of Josh Hartman.">
-    <title>Josh Hartman — personal site</title>
+    <meta name="theme-color" content="#17201a" media="(prefers-color-scheme: dark)">
+    <meta name="description" content="Josh Hartman's home page and personal profile.">
+    <title>Josh Hartman — Home</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <nav aria-label="Main navigation">
-        <a href="#writing">Writing</a>
-      </nav>
-    </header>
-
+    <nav class="page-nav" aria-label="Primary navigation">
+      <a href="writing.html">Blog</a>
+    </nav>
     <main id="main">
       <section class="hero page-width" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <h1 id="hero-title">Hi, I’m Josh<span class="accent">.</span><br>Good to have you here.</h1>
+          <h1 id="hero-title">Hi, I’m Josh.<br>Good to have you here.</h1>
           <p class="hero-intro">I’m a <span class="placeholder">[your role or what you do]</span> who cares about making thoughtful things for the web. This is where I share what I’m working on and what I’m learning along the way.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#writing">Read my notes <span aria-hidden="true">↓</span></a>
             <a class="text-link" href="https://www.linkedin.com/pub/josh-hartman/40/277/169" target="_blank" rel="noreferrer">Find me on LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <a class="scroll-cue" href="#writing"><span aria-hidden="true">↓</span> Browse the notes</a>
-      </section>
-
-      <section class="writing-section page-width" id="writing" aria-labelledby="writing-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow section-eyebrow">Notes & ideas</p>
-            <h2 id="writing-title">A few things I’ve been thinking about<span class="accent">.</span></h2>
-          </div>
-          <p class="section-description">Occasional notes on making, learning, and paying attention.</p>
-        </div>
-        <div class="post-error" id="post-error" role="alert" hidden></div>
-        <div class="post-list" id="post-list"></div>
-        <nav class="post-pagination" id="post-pagination" aria-label="Post pagination" hidden>
-          <button type="button" id="previous-page" aria-controls="post-list" disabled>Previous</button>
-          <p class="post-page-status" id="page-status" role="status" aria-live="polite" aria-atomic="true"></p>
-          <button type="button" id="next-page" aria-controls="post-list" disabled>Next</button>
-        </nav>
-        <noscript><p class="no-script">Turn on JavaScript to read the notes on this page.</p></noscript>
       </section>
 
     </main>

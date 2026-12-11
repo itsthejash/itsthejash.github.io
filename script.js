@@ -291,14 +291,14 @@ async function loadPosts() {
   }
 }
 
-previousPageButton.addEventListener("click", () => {
+if (previousPageButton) previousPageButton.addEventListener("click", () => {
   if (currentPage > 1) {
     currentPage -= 1;
     renderPage();
   }
 });
 
-nextPageButton.addEventListener("click", () => {
+if (nextPageButton) nextPageButton.addEventListener("click", () => {
   const totalPages = Math.ceil(allPosts.length / postsPerPage);
   if (currentPage < totalPages) {
     currentPage += 1;
@@ -306,4 +306,4 @@ nextPageButton.addEventListener("click", () => {
   }
 });
 
-loadPosts();
+if (postList) loadPosts();
