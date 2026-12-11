@@ -63,6 +63,74 @@ function createPostImage(image, postTitle) {
   return figure;
 }
 
+function getSafeLinkDestination(destination) {
+  if (typeof destination !== "string" || !destination.trim() || destination.trim().startsWith("//")) {
+    return null;
+  }
+
+  try {
+    const url = new URL(destination, document.baseURI);
+    if ((url.protocol === "https:" || url.protocol === "http:") && !url.username && !url.password) {
+      return url.href;
+    }
+    if (url.origin === window.location.origin) return url.href;
+  } catch {
+    return null;
+  }
+
+  return null;
+}
+
+function appendInlineContent(container, content, postTitle) {
+  (Array.isArray(content) ? content : []).forEach((part) => {
+    if (typeof part.text !== "string") return;
+
+    const destination = part.href && getSafeLinkDestination(part.href);
+    const element = destination ? document.createElement("a") : document.createDocumentFragment();
+    if (destination) {
+      element.href = destination;
+      element.target = "_blank";
+      element.rel = "noopener noreferrer";
+    }
+
+    const lines = part.text.split("\n");
+    lines.forEach((line, index) => {
+      if (index > 0) element.append(document.createElement("br"));
+      element.append(document.createTextNode(line));
+    });
+
+    if (part.href && !destination) {
+      console.error(`Skipping an unsafe link in "${postTitle}".`);
+    }
+    container.append(element);
+  });
+}
+
+function appendPostBlock(container, block, postTitle) {
+  if (block.type === "paragraph") {
+    const paragraph = document.createElement("p");
+    appendInlineContent(paragraph, block.content, postTitle);
+    container.append(paragraph);
+  } else if (block.type === "image") {
+    const figure = createPostImage(block, postTitle);
+    if (figure) container.append(figure);
+  } else if (block.type === "link") {
+    const destination = getSafeLinkDestination(block.href);
+    if (!destination || typeof block.text !== "string") {
+      console.error(`Skipping an unsafe or incomplete link in "${postTitle}".`);
+      return;
+    }
+
+    const link = document.createElement("a");
+    link.className = "post-link";
+    link.href = destination;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = block.text;
+    container.append(link);
+  }
+}
+
 function createPost(post, index) {
   const article = document.createElement("article");
   article.className = "post-card";
@@ -82,33 +150,49 @@ function createPost(post, index) {
   const content = document.createElement("div");
   content.className = "post-content";
 
-  const title = document.createElement("h3");
-  title.textContent = post.title;
+  if (post.title) {
+    const title = document.createElement("h3");
+    title.textContent = post.title;
+    content.append(title);
+  }
 
-  const excerpt = document.createElement("p");
-  excerpt.className = "post-excerpt";
-  excerpt.textContent = post.excerpt;
+  if (post.excerpt) {
+    const excerpt = document.createElement("p");
+    excerpt.className = "post-excerpt";
+    if (Array.isArray(post.excerpt)) {
+      appendInlineContent(excerpt, post.excerpt, post.title || `post ${index + 1}`);
+    } else {
+      excerpt.textContent = post.excerpt;
+    }
+    content.append(excerpt);
+  }
 
   const details = document.createElement("details");
   const summary = document.createElement("summary");
-  summary.textContent = "Read note";
+  summary.textContent = (post.title || post.type === "video") ? "Read post" : "View post";
   const body = document.createElement("div");
   body.className = "post-body";
-  post.paragraphs.forEach((text) => {
-    const paragraph = document.createElement("p");
-    paragraph.textContent = text;
-    body.append(paragraph);
-  });
-  if (post.images !== undefined && !Array.isArray(post.images)) {
-    console.error(`Skipping images in "${post.title}": images must be an array.`);
+  if (Array.isArray(post.blocks)) {
+    post.blocks.forEach((block) => appendPostBlock(body, block, post.title || `post ${index + 1}`));
   } else {
-    (post.images || []).forEach((image) => {
-      const figure = createPostImage(image, post.title);
-      if (figure) body.append(figure);
+    (post.paragraphs || []).forEach((text) => {
+      const paragraph = document.createElement("p");
+      paragraph.textContent = text;
+      body.append(paragraph);
     });
+    if (post.images !== undefined && !Array.isArray(post.images)) {
+      console.error(`Skipping images in "${post.title}": images must be an array.`);
+    } else {
+      (post.images || []).forEach((image) => {
+        const figure = createPostImage(image, post.title);
+        if (figure) body.append(figure);
+      });
+    }
   }
-  details.append(summary, body);
-  content.append(title, excerpt, details);
+  if (body.childNodes.length) {
+    details.append(summary, body);
+    content.append(details);
+  }
 
   const number = document.createElement("span");
   number.className = "post-number";

@@ -379,6 +379,26 @@ h2 {
   font-size: 0.84rem;
 }
 
+.post-body a,
+.post-excerpt a {
+  color: var(--green);
+  text-decoration-color: var(--green-dark);
+  text-underline-offset: 3px;
+}
+
+.post-link {
+  display: inline-block;
+  margin-top: 0.8rem;
+  color: var(--green);
+  text-decoration-color: var(--green-dark);
+  text-underline-offset: 3px;
+}
+
+.post-link::after {
+  color: var(--amber);
+  content: " ↗";
+}
+
 .post-body p:last-child {
   margin-bottom: 0;
 }
