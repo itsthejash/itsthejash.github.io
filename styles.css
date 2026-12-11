@@ -404,6 +404,7 @@ h2 {
 .post-body a,
 .post-excerpt a {
   color: var(--green);
+  overflow-wrap: anywhere;
   text-decoration-color: var(--green-dark);
   text-underline-offset: 3px;
 }

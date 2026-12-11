@@ -13,7 +13,7 @@ Post text and link labels are rendered as text rather than interpreted as HTML. 
 
 ### Post content format
 
-The year-based archive contains the non-video posts imported from the public `jash.me` feed. Posts with video content are excluded. To add a local image, place the file in the repository's `images/` folder and use its path relative to the site root. Image `alt` text is required; captions are optional.
+The year-based archive contains the non-video posts imported from the public `jash.me` feed. Posts with video content are excluded. Imported post photos are stored locally under `images/posts/{year}/`, so the site does not depend on Tumblr to display them. To add another local image, place the file in the repository's `images/` folder and use its path relative to the site root. Image `alt` text is required; captions are optional.
 
 The manifest lists year directories:
 
