@@ -12,7 +12,7 @@ Post text and link labels are rendered as text rather than interpreted as HTML. 
 
 ### Post content format
 
-The archive in `posts.js` is imported from the public `jash.me` post feed. To add a local image, place the file in the repository's `images/` folder and use its path relative to the page. Image `alt` text is required; captions are optional. Video posts can link to their original post when a static embed is unavailable.
+The non-video archive in `posts.js` is imported from the public `jash.me` post feed. Video posts are excluded. To add a local image, place the file in the repository's `images/` folder and use its path relative to the page. Image `alt` text is required; captions are optional.
 
 ```js
 {

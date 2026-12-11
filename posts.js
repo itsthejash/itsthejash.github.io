@@ -1,24 +1,5 @@
-// Imported from the public jash.me Tumblr archive; post order follows the source feed.
+// Non-video posts imported from the public jash.me Tumblr archive in source-feed order.
 const posts = [
-  {
-    "id": "159997758007",
-    "date": "2017-04-25",
-    "type": "video",
-    "category": "Video",
-    "sourceUrl": "https://jash.me/post/159997758007/pikes-peak-descent-last-year-while-on-vacation",
-    "excerpt": [
-      {
-        "text": "Pikes Peak descent last year while on vacation"
-      }
-    ],
-    "blocks": [
-      {
-        "type": "link",
-        "text": "Watch video on jash.me",
-        "href": "https://jash.me/post/159997758007/pikes-peak-descent-last-year-while-on-vacation"
-      }
-    ]
-  },
   {
     "id": "159997628052",
     "date": "2017-04-25",
