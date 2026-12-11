@@ -1,19 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500">
-  <rect width="960" height="500" rx="24" fill="#101711"/>
-  <rect x="64" y="46" width="340" height="280" rx="18" fill="#202c23"/>
-  <rect x="84" y="66" width="300" height="240" rx="10" fill="#111b13"/>
-  <circle cx="305" cy="126" r="43" fill="#e8b56e"/>
-  <path d="M84 237c47-41 91-42 139-3 49-41 101-39 161 1v71H84z" fill="#405a44"/>
-  <path d="M84 271c63-35 115-27 169 4 41-24 83-23 131 2v29H84z" fill="#293d30"/>
-  <path d="M48 352h864v29H48z" fill="#344239"/>
-  <path d="M112 381h30v88h-30zm706 0h30v88h-30z" fill="#253329"/>
-  <rect x="414" y="295" width="244" height="45" rx="7" transform="rotate(-4 414 295)" fill="#8a6e43"/>
-  <rect x="427" y="300" width="215" height="31" rx="4" transform="rotate(-4 427 300)" fill="#162319"/>
-  <path d="m457 311 137-10m-130 19 116-9" stroke="#647866" stroke-linecap="round" stroke-width="4"/>
-  <rect x="685" y="285" width="72" height="65" rx="12" fill="#1a271d"/>
-  <path d="M756 301h13a17 17 0 0 1 0 34h-13" fill="none" stroke="#1a271d" stroke-width="10"/>
-  <path d="M705 273c-14-17 13-21 0-39m28 39c-14-17 13-21 0-39" fill="none" stroke="#e8b56e" stroke-linecap="round" stroke-width="5"/>
-  <path d="M834 351c-8-43-4-83 9-121" fill="none" stroke="#84f5a1" stroke-linecap="round" stroke-width="8"/>
-  <path d="M840 278c-32 0-45-18-43-41 25-2 42 11 43 41zm7-19c3-29 21-43 45-40 1 24-14 40-45 40zm-10-37c-26-12-31-33-19-53 22 7 31 24 19 53z" fill="#84f5a1"/>
-  <path d="M815 351h55l-7 39h-41z" fill="#b28b54"/>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --svg-bg: #101711;
+      --svg-frame: #202c23;
+      --svg-window: #111b13;
+      --svg-amber: #e8b56e;
+      --svg-hill-light: #405a44;
+      --svg-hill-dark: #293d30;
+      --svg-desk: #344239;
+      --svg-leg: #253329;
+      --svg-notebook-edge: #8a6e43;
+      --svg-page: #162319;
+      --svg-rule: #647866;
+      --svg-cup: #1a271d;
+      --svg-green: #84f5a1;
+      --svg-planter: #b28b54;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --svg-bg: #edf2eb;
+        --svg-frame: #fffef9;
+        --svg-window: #dcebdd;
+        --svg-amber: #9c5b16;
+        --svg-hill-light: #a9bd9c;
+        --svg-hill-dark: #718c70;
+        --svg-desk: #8d7055;
+        --svg-leg: #6a513e;
+        --svg-notebook-edge: #aa8958;
+        --svg-page: #fffaf0;
+        --svg-rule: #bdad91;
+        --svg-cup: #fffef9;
+        --svg-green: #285f3b;
+        --svg-planter: #a66c35;
+      }
+    }
+  </style>
+  <rect width="960" height="500" rx="24" fill="var(--svg-bg)"/>
+  <rect x="64" y="46" width="340" height="280" rx="18" fill="var(--svg-frame)"/>
+  <rect x="84" y="66" width="300" height="240" rx="10" fill="var(--svg-window)"/>
+  <circle cx="305" cy="126" r="43" fill="var(--svg-amber)"/>
+  <path d="M84 237c47-41 91-42 139-3 49-41 101-39 161 1v71H84z" fill="var(--svg-hill-light)"/>
+  <path d="M84 271c63-35 115-27 169 4 41-24 83-23 131 2v29H84z" fill="var(--svg-hill-dark)"/>
+  <path d="M48 352h864v29H48z" fill="var(--svg-desk)"/>
+  <path d="M112 381h30v88h-30zm706 0h30v88h-30z" fill="var(--svg-leg)"/>
+  <rect x="414" y="295" width="244" height="45" rx="7" transform="rotate(-4 414 295)" fill="var(--svg-notebook-edge)"/>
+  <rect x="427" y="300" width="215" height="31" rx="4" transform="rotate(-4 427 300)" fill="var(--svg-page)"/>
+  <path d="m457 311 137-10m-130 19 116-9" stroke="var(--svg-rule)" stroke-linecap="round" stroke-width="4"/>
+  <rect x="685" y="285" width="72" height="65" rx="12" fill="var(--svg-cup)"/>
+  <path d="M756 301h13a17 17 0 0 1 0 34h-13" fill="none" stroke="var(--svg-cup)" stroke-width="10"/>
+  <path d="M705 273c-14-17 13-21 0-39m28 39c-14-17 13-21 0-39" fill="none" stroke="var(--svg-amber)" stroke-linecap="round" stroke-width="5"/>
+  <path d="M834 351c-8-43-4-83 9-121" fill="none" stroke="var(--svg-green)" stroke-linecap="round" stroke-width="8"/>
+  <path d="M840 278c-32 0-45-18-43-41 25-2 42 11 43 41zm7-19c3-29 21-43 45-40 1 24-14 40-45 40zm-10-37c-26-12-31-33-19-53 22 7 31 24 19 53z" fill="var(--svg-green)"/>
+  <path d="M815 351h55l-7 39h-41z" fill="var(--svg-planter)"/>
 </svg>
