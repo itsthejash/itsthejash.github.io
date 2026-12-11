@@ -75,16 +75,6 @@ summary:focus-visible {
   border-bottom: 1px solid var(--line);
 }
 
-.wordmark {
-  color: var(--green);
-  font-family: var(--font-mono);
-  font-size: 1.55rem;
-  font-weight: 800;
-  letter-spacing: -0.12em;
-  text-decoration: none;
-}
-
-.wordmark span,
 .accent {
   color: var(--amber);
 }
@@ -96,40 +86,25 @@ summary:focus-visible {
 }
 
 .site-header nav a,
-.text-link,
-.contact-links a,
-.back-to-top {
+.text-link {
   font-size: 0.82rem;
   font-weight: 600;
   text-decoration: none;
 }
 
-.site-header nav a:not(.nav-contact):hover,
-.text-link:hover,
-.contact-links a:hover,
-.back-to-top:hover {
+.site-header nav a:hover,
+.text-link:hover {
   color: var(--green);
 }
 
-.site-header nav a:not(.nav-contact)::before {
+.site-header nav a::before {
   color: var(--green-dark);
   content: "[";
 }
 
-.site-header nav a:not(.nav-contact)::after {
+.site-header nav a::after {
   color: var(--green-dark);
   content: "]";
-}
-
-.nav-contact {
-  padding: 0.55rem 0.8rem;
-  border: 1px solid var(--green-dark);
-  background: rgba(132, 245, 161, 0.05);
-  color: var(--green);
-}
-
-.nav-contact span {
-  padding-left: 0.3rem;
 }
 
 .hero {
@@ -441,57 +416,6 @@ h2 {
   color: var(--muted);
 }
 
-.contact-section {
-  padding: 4.5rem 0;
-  border-block: 1px solid var(--green-dark);
-  background: #0d1510;
-  color: var(--ink);
-}
-
-.contact-section .eyebrow {
-  color: var(--green);
-}
-
-.contact-inner {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 2rem;
-}
-
-.contact-section h2 {
-  margin-bottom: 0.6rem;
-  font-size: clamp(1.8rem, 4vw, 2.5rem);
-}
-
-.contact-section p:not(.eyebrow) {
-  margin-bottom: 0;
-  color: var(--muted);
-}
-
-.contact-links {
-  display: flex;
-  gap: 1.6rem;
-  padding-bottom: 0.25rem;
-}
-
-.contact-links a {
-  color: var(--green);
-}
-
-.site-footer {
-  display: flex;
-  min-height: 86px;
-  align-items: center;
-  justify-content: space-between;
-  border-top: 1px solid var(--line);
-}
-
-.back-to-top {
-  color: var(--muted);
-  font-size: 0.76rem;
-}
-
 @media (max-width: 760px) {
   .page-width,
   .site-header {
@@ -533,13 +457,6 @@ h2 {
     margin-top: 1rem;
   }
 
-  .contact-inner {
-    display: block;
-  }
-
-  .contact-links {
-    margin-top: 1.8rem;
-  }
 }
 
 @media (max-width: 520px) {
@@ -554,10 +471,6 @@ h2 {
 
   .site-header nav a {
     font-size: 0.69rem;
-  }
-
-  .nav-contact {
-    padding: 0.45rem 0.55rem;
   }
 
   .hero {
@@ -593,9 +506,6 @@ h2 {
     grid-row: 2;
   }
 
-  .site-footer {
-    min-height: 76px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
