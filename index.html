@@ -9,7 +9,6 @@
     <meta name="description" content="The personal website and notes of Josh Hartman.">
     <title>Josh Hartman — personal site</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="posts.js" defer></script>
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -41,7 +40,13 @@
           </div>
           <p class="section-description">Occasional notes on making, learning, and paying attention.</p>
         </div>
-        <div class="post-list" id="post-list" aria-live="polite"></div>
+        <div class="post-error" id="post-error" role="alert" hidden></div>
+        <div class="post-list" id="post-list"></div>
+        <nav class="post-pagination" id="post-pagination" aria-label="Post pagination" hidden>
+          <button type="button" id="previous-page" aria-controls="post-list" disabled>Previous</button>
+          <p class="post-page-status" id="page-status" role="status" aria-live="polite" aria-atomic="true"></p>
+          <button type="button" id="next-page" aria-controls="post-list" disabled>Next</button>
+        </nav>
         <noscript><p class="no-script">Turn on JavaScript to read the notes on this page.</p></noscript>
       </section>
 

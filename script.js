@@ -1,4 +1,12 @@
 const postList = document.querySelector("#post-list");
+const postError = document.querySelector("#post-error");
+const pagination = document.querySelector("#post-pagination");
+const previousPageButton = document.querySelector("#previous-page");
+const nextPageButton = document.querySelector("#next-page");
+const pageStatus = document.querySelector("#page-status");
+const postsPerPage = 10;
+let allPosts = [];
+let currentPage = 1;
 
 function formatDate(dateString) {
   const date = new Date(`${dateString}T12:00:00`);
@@ -203,6 +211,99 @@ function createPost(post, index) {
   return article;
 }
 
-if (postList && Array.isArray(posts)) {
-  posts.forEach((post, index) => postList.append(createPost(post, index)));
+async function fetchArchiveFile(path) {
+  const response = await fetch(new URL(path, document.baseURI));
+  if (!response.ok) {
+    throw new Error(`${path} returned HTTP ${response.status}`);
+  }
+  return response.json();
 }
+
+function isVideoPost(post) {
+  return post?.type?.toLowerCase() === "video"
+    || (Array.isArray(post?.blocks) && post.blocks.some((block) => block?.type?.toLowerCase() === "video"));
+}
+
+function renderPage() {
+  const totalPages = Math.ceil(allPosts.length / postsPerPage);
+  const start = (currentPage - 1) * postsPerPage;
+  const pagePosts = allPosts.slice(start, start + postsPerPage);
+
+  postList.replaceChildren();
+  pagePosts.forEach((post, index) => postList.append(createPost(post, start + index)));
+
+  const firstPost = start + 1;
+  const lastPost = start + pagePosts.length;
+  pageStatus.textContent = `Page ${currentPage} of ${totalPages} - posts ${firstPost}-${lastPost} of ${allPosts.length}`;
+  pagination.hidden = totalPages <= 1;
+  previousPageButton.disabled = currentPage === 1;
+  nextPageButton.disabled = currentPage === totalPages;
+}
+
+async function loadPosts() {
+  try {
+    const manifest = await fetchArchiveFile("posts/index.json");
+    if (
+      !manifest
+      || !Array.isArray(manifest.years)
+      || manifest.years.length === 0
+      || manifest.years.some((year) => !Number.isInteger(year) || year < 1000 || year > 9999)
+      || new Set(manifest.years).size !== manifest.years.length
+    ) {
+      throw new Error("posts/index.json must contain a unique list of four-digit years.");
+    }
+
+    const yearFiles = await Promise.all(manifest.years.map(async (year) => {
+      const path = `posts/${year}/posts.json`;
+      const posts = await fetchArchiveFile(path);
+      if (!Array.isArray(posts)) {
+        throw new Error(`${path} must contain a JSON array.`);
+      }
+      if (
+        posts.some((post) => !post
+          || typeof post.date !== "string"
+          || !/^\d{4}-\d{2}-\d{2}$/.test(post.date)
+          || post.date.slice(0, 4) !== String(year))
+      ) {
+        throw new Error(`${path} contains a post with a missing or mismatched date.`);
+      }
+      return posts;
+    }));
+
+    allPosts = yearFiles
+      .flat()
+      .filter((post) => !isVideoPost(post))
+      .sort((first, second) => second.date.localeCompare(first.date));
+    if (allPosts.length === 0) {
+      throw new Error("No non-video posts were found in the archive.");
+    }
+
+    currentPage = 1;
+    postError.hidden = true;
+    renderPage();
+  } catch (error) {
+    console.error("Unable to load the post archive.", error);
+    postList.replaceChildren();
+    pagination.hidden = true;
+    postError.hidden = false;
+    const details = error instanceof Error ? ` ${error.message}` : "";
+    postError.textContent = `Unable to load posts. Please try again later.${details}`;
+  }
+}
+
+previousPageButton.addEventListener("click", () => {
+  if (currentPage > 1) {
+    currentPage -= 1;
+    renderPage();
+  }
+});
+
+nextPageButton.addEventListener("click", () => {
+  const totalPages = Math.ceil(allPosts.length / postsPerPage);
+  if (currentPage < totalPages) {
+    currentPage += 1;
+    renderPage();
+  }
+});
+
+loadPosts();
