@@ -87,10 +87,6 @@ button:focus-visible {
   transform: translateY(0);
 }
 
-.accent {
-  color: var(--amber);
-}
-
 .text-link {
   font-size: 0.82rem;
   font-weight: 600;
