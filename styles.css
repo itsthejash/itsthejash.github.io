@@ -10,7 +10,6 @@
   --amber: #e8b56e;
   --grid: rgba(132, 245, 161, 0.025);
   --glow: rgba(132, 245, 161, 0.12);
-  --status-glow: rgba(132, 245, 161, 0.55);
   --amber-underline: rgba(232, 181, 110, 0.55);
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
 }
@@ -28,7 +27,6 @@
     --amber: #82500a;
     --grid: rgba(23, 72, 39, 0.045);
     --glow: transparent;
-    --status-glow: rgba(23, 107, 54, 0.22);
     --amber-underline: rgba(130, 80, 10, 0.5);
   }
 }
@@ -148,22 +146,6 @@ summary:focus-visible {
   text-transform: uppercase;
 }
 
-.hero .eyebrow::before {
-  color: var(--amber);
-  content: "[online] ";
-}
-
-.status-dot {
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  margin-right: 0.5rem;
-  border-radius: 50%;
-  background: var(--green);
-  box-shadow: 0 0 8px var(--status-glow);
-  vertical-align: 1px;
-}
-
 h1,
 h2,
 p {
@@ -258,11 +240,6 @@ h1 {
 .section-eyebrow {
   margin-bottom: 1.2rem;
   color: var(--green);
-}
-
-.section-eyebrow::before {
-  color: var(--amber);
-  content: "$ ";
 }
 
 h2 {
@@ -366,11 +343,6 @@ h2 {
   font-size: 0.78rem;
   font-weight: 600;
   list-style-position: inside;
-}
-
-.post-card summary::before {
-  color: var(--amber);
-  content: "$ ";
 }
 
 .post-body {
