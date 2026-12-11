@@ -87,6 +87,34 @@ button:focus-visible {
   transform: translateY(0);
 }
 
+.page-nav {
+  position: absolute;
+  top: 1.25rem;
+  right: max(1.5rem, calc((100% - 1120px) / 2));
+  z-index: 3;
+}
+
+.page-nav a {
+  color: var(--green);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page-nav a::before {
+  color: var(--amber);
+  content: "[";
+}
+
+.page-nav a::after {
+  color: var(--amber);
+  content: "]";
+}
+
+.page-nav a:hover {
+  color: var(--ink);
+}
+
 .text-link {
   font-size: 0.82rem;
   font-weight: 600;

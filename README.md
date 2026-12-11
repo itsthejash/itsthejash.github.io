@@ -4,7 +4,8 @@ A lightweight, single-page portfolio built with plain HTML, CSS, and JavaScript.
 
 ## Updating the site
 
-- Edit the intro copy in `index.html`.
+- Edit the home/hero copy in `index.html`. The upper-right Writing link points to `writing.html`.
+- Edit writing-page headings and navigation copy in `writing.html`. Archive scripts load only from that page.
 - Add or update posts in `posts/{year}/posts.json`. Each file is a JSON array, and every post's ISO-formatted date must match its directory year.
 - Add each available year once to the `years` array in `posts/index.json`. The page fetches those files, filters out video content, sorts the posts newest-first, and shows 10 posts per page.
 - Adjust layout and colors in `styles.css`.
