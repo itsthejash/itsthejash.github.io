@@ -59,7 +59,8 @@ a {
 }
 
 a:focus-visible,
-summary:focus-visible {
+summary:focus-visible,
+button:focus-visible {
   outline: 3px solid var(--amber);
   outline-offset: 4px;
   border-radius: 2px;
@@ -280,6 +281,55 @@ h2 {
   gap: 0.8rem;
 }
 
+.post-error {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--amber);
+  overflow-wrap: anywhere;
+}
+
+.post-error[hidden],
+.post-pagination[hidden] {
+  display: none;
+}
+
+.post-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+
+.post-pagination button {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--green);
+  font: inherit;
+  font-size: 0.76rem;
+  cursor: pointer;
+}
+
+.post-pagination button:hover:not(:disabled) {
+  border-color: var(--green);
+}
+
+.post-pagination button:disabled {
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.post-page-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.74rem;
+  text-align: center;
+}
+
 .post-card {
   display: grid;
   grid-template-columns: 145px minmax(0, 1fr) 32px;
@@ -481,6 +531,15 @@ h2 {
   .post-category {
     display: inline;
     margin-right: 0.6rem;
+  }
+
+  .post-pagination {
+    gap: 0.7rem;
+  }
+
+  .post-page-status {
+    flex-basis: 100%;
+    order: -1;
   }
 
   .post-number {
