@@ -221,19 +221,7 @@ h1 {
   color: var(--amber);
 }
 
-.scroll-cue {
-  position: absolute;
-  bottom: 1.5rem;
-  left: 0;
-  color: var(--muted);
-  font-size: 0.75rem;
-  text-decoration: none;
-}
 
-.scroll-cue span {
-  padding-right: 0.4rem;
-  color: var(--green);
-}
 
 .section-eyebrow {
   margin-bottom: 1.2rem;
@@ -462,10 +450,6 @@ h2 {
     grid-template-columns: 1fr;
     padding-top: 4.4rem;
     padding-bottom: 5.6rem;
-  }
-
-  .scroll-cue {
-    bottom: 1.4rem;
   }
 
   .writing-section {
