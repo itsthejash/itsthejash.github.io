@@ -187,35 +187,6 @@ h1 {
   gap: 1.1rem 1.75rem;
 }
 
-.button {
-  display: inline-flex;
-  min-height: 48px;
-  align-items: center;
-  justify-content: center;
-  gap: 0.7rem;
-  padding: 0.65rem 1.1rem;
-  border: 1px solid var(--green);
-  font-size: 0.85rem;
-  font-weight: 700;
-  text-decoration: none;
-  transition: background-color 160ms ease, color 160ms ease;
-}
-
-.button:hover {
-  background: var(--green);
-  color: var(--paper);
-}
-
-.button-primary {
-  background: var(--green);
-  color: var(--paper);
-}
-
-.button-primary:hover {
-  background: transparent;
-  color: var(--green);
-}
-
 .text-link span {
   margin-left: 0.25rem;
   color: var(--amber);
