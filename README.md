@@ -1,6 +1,8 @@
 # Josh Hartman — personal site
 
-A lightweight, single-page portfolio built with plain HTML, CSS, and JavaScript. GitHub Pages can serve it directly; there is no build step, backend, or package install.
+A lightweight, responsive portfolio built with plain HTML, CSS, and JavaScript. GitHub Pages can serve it directly; there is no build step, backend, or package install.
+
+The site stays static on GitHub Pages. Python 3 (standard library only) is used locally to turn text drafts into the existing JSON archive; it is not needed to serve the site.
 
 ## Updating the site
 
@@ -8,9 +10,27 @@ A lightweight, single-page portfolio built with plain HTML, CSS, and JavaScript.
 - Edit writing-page headings and navigation copy in `writing.html`. Archive scripts load only from that page.
 - Add or update posts in `posts/{year}/posts.json`. Each file is a JSON array, and every post's ISO-formatted date must match its directory year.
 - Add each available year once to the `years` array in `posts/index.json`. The page fetches those files, filters out video content, sorts the posts newest-first, and shows 10 posts per page.
+- Use the draft workflow below to preview or publish a local post without manually editing the archive JSON.
 - Adjust layout and colors in `styles.css`.
 
 Post text and link labels are rendered as text rather than interpreted as HTML. Image and link destinations are restricted to local paths or safe HTTP(S) URLs.
+
+### Draft-to-post workflow
+
+Create a folder directly under `drafts/` and add a UTF-8 `post.txt` file. Separate paragraphs with blank lines. Optionally add JPG, JPEG, PNG, GIF, or WebP images directly in the same folder; those files are included in filename order. Other files and nested folders are rejected.
+
+Run the script from the repository root with exactly two arguments:
+
+```sh
+python3 scripts/post_draft.py <draft-folder> preview
+python3 scripts/post_draft.py <draft-folder> post
+```
+
+For example, `drafts/weekend-ride/post.txt` can be previewed with `python3 scripts/post_draft.py weekend-ride preview`.
+
+The title is derived from the folder name by replacing separators with spaces and title-casing it. The excerpt is the first paragraph, shortened to about 240 characters when needed. The full text is split into paragraph blocks; HTML is displayed as escaped text, not markup. Image alt text is derived from each image filename. The stable post ID and image filenames are based on the folder-name slug, so publishing the same draft twice is rejected.
+
+`preview` writes a styled `preview.html` at the repository root and leaves the archive unchanged. This generated file is ignored by Git; open it in a browser to review the post and draft images. `post` uses the current local date, copies images into `images/posts/{year}/`, appends the post to `posts/{year}/posts.json` in newest-first order, and updates `posts/index.json` if the year is new.
 
 ### Post content format
 
