@@ -28,7 +28,7 @@ python3 scripts/post_draft.py <draft-folder> post
 
 For example, `drafts/weekend-ride/post.txt` can be previewed with `python3 scripts/post_draft.py weekend-ride preview`.
 
-The title is derived from the folder name by replacing separators with spaces and title-casing it. The excerpt is the first paragraph, shortened to about 240 characters when needed. The full text is split into paragraph blocks; HTML is displayed as escaped text, not markup. Image alt text is derived from each image filename. The stable post ID and image filenames are based on the folder-name slug, so publishing the same draft twice is rejected.
+The title is derived from the folder name by replacing separators with spaces and title-casing it. The excerpt is exactly the first 100 characters of the full text, which remains in paragraph blocks without truncation. HTML is displayed as escaped text, not markup. Image alt text and stable image filenames are derived from the draft folder and image filenames. Each publish gets a UUID post ID; a separate stable `draftKey` records the draft folder so repeated attempts are rejected even though IDs are regenerated.
 
 `preview` writes a styled `preview.html` at the repository root and leaves the archive unchanged. This generated file is ignored by Git; open it in a browser to review the post and draft images. `post` uses the current local date, copies images into `images/posts/{year}/`, appends the post to `posts/{year}/posts.json` in newest-first order, and updates `posts/index.json` if the year is new.
 
@@ -78,4 +78,4 @@ For example, add this entry to `posts/2025/posts.json`:
 ]
 ```
 
-Use ordered `paragraph`, `image`, and `link` blocks to preserve content order. Legacy `paragraphs` and `images` fields remain supported. If any manifest or year file cannot be loaded, the page displays an archive error instead of silently showing an empty list.
+Use ordered `paragraph`, `image`, and `link` blocks to preserve content order. Each post's `excerpt` is the first 100 characters of its textual content; keep the complete text in paragraph blocks. Legacy `paragraphs` and `images` fields remain supported. If any manifest or year file cannot be loaded, the page displays an archive error instead of silently showing an empty list.

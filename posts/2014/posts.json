@@ -5,12 +5,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/99962192082/trying-to-do-more-races-this-year-this-one-is",
-    "excerpt": [
-      {
-        "text": "Trying to do more races this year. This one is from this past weekend at De Pijp Smoke & Suds in NW AR."
-      }
-    ],
+    "excerpt": "Trying to do more races this year. This one is from this past weekend at De Pijp Smoke & Suds in NW ",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Trying to do more races this year. This one is from this past weekend at De Pijp Smoke & Suds in NW AR."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/99962192082-01.jpg",
@@ -36,12 +40,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/93935946212/finished-pretty-happy-with-it",
-    "excerpt": [
-      {
-        "text": "Finished, pretty happy with it."
-      }
-    ],
+    "excerpt": "Finished, pretty happy with it.",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Finished, pretty happy with it."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/93935946212-01.jpg",
@@ -55,12 +63,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/93748828427/getting-there-i-got-the-cables-all-ran-and",
-    "excerpt": [
-      {
-        "text": "Getting there. I got the cables all ran and realized my chain breaker was not going to work with this chain…"
-      }
-    ],
+    "excerpt": "Getting there. I got the cables all ran and realized my chain breaker was not going to work with thi",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Getting there. I got the cables all ran and realized my chain breaker was not going to work with this chain…"
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/93748828427-01.jpg",
@@ -74,12 +86,24 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/93183198647/getting-rid-of-the-caad4-and-moving-on-up-to-the",
-    "excerpt": [
-      {
-        "text": "Getting rid of the CAAD4 and moving on up to the CAAD9. I’ve started collecting the parts from local people and am awaiting some new stuff this week.\n\nShould be full DA 7900 component wise, still unsure about whether I will find some new wheels or not…"
-      }
-    ],
+    "excerpt": "Getting rid of the CAAD4 and moving on up to the CAAD9. I’ve started collecting the parts from local",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Getting rid of the CAAD4 and moving on up to the CAAD9. I’ve started collecting the parts from local people and am awaiting some new stuff this week."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Should be full DA 7900 component wise, still unsure about whether I will find some new wheels or not…"
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/93183198647-01.jpg",
@@ -98,12 +122,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/92110017957/went-to-fl-for-vacation-earlier-this-summer",
-    "excerpt": [
-      {
-        "text": "Went to FL for vacation earlier this summer, decent change of scenery for a week."
-      }
-    ],
+    "excerpt": "Went to FL for vacation earlier this summer, decent change of scenery for a week.",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Went to FL for vacation earlier this summer, decent change of scenery for a week."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/92110017957-01.jpg",
@@ -122,12 +150,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/84191971437/screen-capture-from-the-gopro-slaughter-pen",
-    "excerpt": [
-      {
-        "text": "Screen capture from the GoPro @ Slaughter Pen Hollow in Bentonville, AR. Sometimes I miss having my DSLR, but it was a really expensive paper weight for the last few years."
-      }
-    ],
+    "excerpt": "Screen capture from the GoPro @ Slaughter Pen Hollow in Bentonville, AR. Sometimes I miss having my ",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Screen capture from the GoPro @ Slaughter Pen Hollow in Bentonville, AR. Sometimes I miss having my DSLR, but it was a really expensive paper weight for the last few years."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/84191971437-01.jpg",
@@ -141,12 +173,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/84191762417/i-got-a-wheel-problem-here",
-    "excerpt": [
-      {
-        "text": "I got a wheel problem here."
-      }
-    ],
+    "excerpt": "I got a wheel problem here.",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "I got a wheel problem here."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/84191762417-01.jpg",
@@ -160,12 +196,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/83486368994/now-i-can-jump-curbs-in-stealth-mode",
-    "excerpt": [
-      {
-        "text": "Now I can jump curbs in stealth mode!"
-      }
-    ],
+    "excerpt": "Now I can jump curbs in stealth mode!",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Now I can jump curbs in stealth mode!"
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/83486368994-01.jpg",
@@ -179,12 +219,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/83486166500/took-a-trip-to-ride-some-singletrack-at-two-rivers",
-    "excerpt": [
-      {
-        "text": "Took a trip to ride some singletrack at Two Rivers and hang out with some friends this weekend in SWMO. Unfortunately I didn’t get much in the way of photos as a sharp rock (most likely) ended my day early."
-      }
-    ],
+    "excerpt": "Took a trip to ride some singletrack at Two Rivers and hang out with some friends this weekend in SW",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Took a trip to ride some singletrack at Two Rivers and hang out with some friends this weekend in SWMO. Unfortunately I didn’t get much in the way of photos as a sharp rock (most likely) ended my day early."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/83486166500-01.jpg",
@@ -208,12 +252,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/83485698705/slaughter-pen-hollow-in-bentonville-ar",
-    "excerpt": [
-      {
-        "text": "Slaughter Pen Hollow in Bentonville, AR"
-      }
-    ],
+    "excerpt": "Slaughter Pen Hollow in Bentonville, AR",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Slaughter Pen Hollow in Bentonville, AR"
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/83485698705-01.jpg",
@@ -227,12 +275,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/83485539365/damn-i-need-a-new-seatpost-and-unfortunately-the",
-    "excerpt": [
-      {
-        "text": "Damn, I need a new seatpost… and unfortunately the rear tire only made it a little over 15 miles before calling it quits."
-      }
-    ],
+    "excerpt": "Damn, I need a new seatpost… and unfortunately the rear tire only made it a little over 15 miles bef",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Damn, I need a new seatpost… and unfortunately the rear tire only made it a little over 15 miles before calling it quits."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/83485539365-01.jpg",
@@ -246,12 +298,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/82054639635/it-was-time-for-some-spring-cleaning-aka-i-didnt",
-    "excerpt": [
-      {
-        "text": "It was time for some spring cleaning AKA I didn’t clean it all winter… #neglected"
-      }
-    ],
+    "excerpt": "It was time for some spring cleaning AKA I didn’t clean it all winter… #neglected",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "It was time for some spring cleaning AKA I didn’t clean it all winter… #neglected"
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/82054639635-01.jpg",
@@ -265,12 +321,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/81552747489/my-fargo-in-some-snow-that-we-had-this-winter-a",
-    "excerpt": [
-      {
-        "text": "My Fargo in some snow that we had this winter. A friend gave me some woodchipper bars to put on it so I probably need to get around to finding some drop bar brake levers."
-      }
-    ],
+    "excerpt": "My Fargo in some snow that we had this winter. A friend gave me some woodchipper bars to put on it s",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "My Fargo in some snow that we had this winter. A friend gave me some woodchipper bars to put on it so I probably need to get around to finding some drop bar brake levers."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/81552747489-01.jpg",
@@ -284,12 +344,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/81552019389/ive-been-slacking-when-it-comes-to-posting-here",
-    "excerpt": [
-      {
-        "text": "I’ve been slacking when it comes to posting here. Got the CX bike out in the rain today for a bit…it was still dirty from this winter anyways."
-      }
-    ],
+    "excerpt": "I’ve been slacking when it comes to posting here. Got the CX bike out in the rain today for a bit…it",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "I’ve been slacking when it comes to posting here. Got the CX bike out in the rain today for a bit…it was still dirty from this winter anyways."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/81552019389-01.jpg",
@@ -303,12 +367,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/77654547204/got-the-road-bike-out-for-the-first-time-in-a-few",
-    "excerpt": [
-      {
-        "text": "Got the road bike out for the first time in a few months this weekend."
-      }
-    ],
+    "excerpt": "Got the road bike out for the first time in a few months this weekend.",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Got the road bike out for the first time in a few months this weekend."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/77654547204-01.jpg",
@@ -322,12 +390,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/75861691277/probably-one-of-my-favorite-photos-i-have-taken",
-    "excerpt": [
-      {
-        "text": "Probably one of my favorite photos I have taken."
-      }
-    ],
+    "excerpt": "Probably one of my favorite photos I have taken.",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Probably one of my favorite photos I have taken."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/75861691277-01.jpg",
@@ -341,12 +413,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/75859554199/so-i-realized-i-never-posted-any-photos-from-my",
-    "excerpt": [
-      {
-        "text": "So, I realized I never posted any photos from my 1-way Katy Trail trip last summer… ."
-      }
-    ],
+    "excerpt": "So, I realized I never posted any photos from my 1-way Katy Trail trip last summer… .\n\n…here are a f",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "So, I realized I never posted any photos from my 1-way Katy Trail trip last summer… ."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/75859554199-01.jpg",
@@ -393,12 +469,17 @@
     "type": "regular",
     "category": "Post",
     "sourceUrl": "https://jash.me/post/75667025196/to-host-or-not-to-host",
-    "excerpt": [
+    "excerpt": "So I had been using GoDaddy to host the site and decided to ditch it since it was a little overkill ",
+    "blocks": [
       {
-        "text": "So I had been using GoDaddy to host the site and decided to ditch it since it was a little overkill for what I was using it for. I really need to make some changes here to get it looking a little better when I have some time, although I am just a lowly Java developer so it will probably still be ugly…"
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "So I had been using GoDaddy to host the site and decided to ditch it since it was a little overkill for what I was using it for. I really need to make some changes here to get it looking a little better when I have some time, although I am just a lowly Java developer so it will probably still be ugly…"
+          }
+        ]
       }
     ],
-    "blocks": [],
     "title": "To host or not to host. . ."
   },
   {
@@ -407,12 +488,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/75666661500/its-a-bit-snowy-here-in-st-louis-took-the-ss",
-    "excerpt": [
-      {
-        "text": "Its a bit snowy here in St. Louis, took the SS Fargo out for a short cruise through Forest Park."
-      }
-    ],
+    "excerpt": "Its a bit snowy here in St. Louis, took the SS Fargo out for a short cruise through Forest Park.",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Its a bit snowy here in St. Louis, took the SS Fargo out for a short cruise through Forest Park."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/75666661500-01.jpg",
@@ -426,12 +511,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/75666523454/picked-up-an-italvega-the-other-day-really-not",
-    "excerpt": [
-      {
-        "text": "Picked up an Italvega the other day… really not sure what model it is but it does have all the top of the line components of the day as far as I know."
-      }
-    ],
+    "excerpt": "Picked up an Italvega the other day… really not sure what model it is but it does have all the top o",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Picked up an Italvega the other day… really not sure what model it is but it does have all the top of the line components of the day as far as I know."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2014/75666523454-01.jpg",

@@ -13,6 +13,7 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 from urllib.parse import quote
+from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parent.parent
 DRAFTS_DIR = ROOT / "drafts"
@@ -81,8 +82,25 @@ def read_draft(folder_name: str) -> tuple[Path, str, str, list[Path]]:
 
 
 def paragraph_texts(body: str) -> list[str]:
-    paragraphs = [re.sub(r"\s+", " ", part).strip() for part in re.split(r"\n\s*\n", body)]
+    paragraphs = [part.strip() for part in re.split(r"\n\s*\n", body)]
     return [paragraph for paragraph in paragraphs if paragraph]
+
+
+def content_text(blocks: list[dict]) -> str:
+    paragraphs = []
+    for block in blocks:
+        if block.get("type") == "paragraph":
+            content = block.get("content", [])
+            paragraphs.append(
+                "".join(part.get("text", "") for part in content if isinstance(part, dict))
+            )
+        elif block.get("type") == "link" and isinstance(block.get("text"), str):
+            paragraphs.append(block["text"])
+    return "\n\n".join(paragraphs)
+
+
+def excerpt_from_blocks(blocks: list[dict]) -> str:
+    return content_text(blocks)[:100]
 
 
 def make_post(folder_name: str, body: str, slug: str, images: list[Path], today: date) -> dict:
@@ -92,9 +110,6 @@ def make_post(folder_name: str, body: str, slug: str, images: list[Path], today:
 
     title = re.sub(r"[-_.]+", " ", folder_name)
     title = re.sub(r"\s+", " ", title).strip().title()
-    excerpt = paragraphs[0]
-    if len(excerpt) > 240:
-        excerpt = excerpt[:237].rsplit(" ", 1)[0].rstrip(" .,;:") + "..."
 
     year = str(today.year)
     blocks = [{"type": "paragraph", "content": [{"text": paragraph}]} for paragraph in paragraphs]
@@ -111,12 +126,13 @@ def make_post(folder_name: str, body: str, slug: str, images: list[Path], today:
         )
 
     return {
-        "id": f"draft-{slug}",
+        "id": str(uuid4()),
         "date": today.isoformat(),
         "type": "photo" if images else "regular",
         "category": "Photo" if images else "Post",
         "title": title,
-        "excerpt": [{"text": excerpt}],
+        "draftKey": f"drafts/{folder_name.casefold()}",
+        "excerpt": excerpt_from_blocks(blocks),
         "blocks": blocks,
     }
 
@@ -125,7 +141,7 @@ def render_preview(post: dict, draft_dir: Path, images: list[Path]) -> str:
     title = html.escape(post["title"])
     date_text = html.escape(post["date"])
     category = html.escape(post["category"])
-    excerpt = html.escape(post["excerpt"][0]["text"])
+    excerpt = html.escape(post["excerpt"])
     paragraphs = "\n".join(
         f'            <p>{html.escape(block["content"][0]["text"])}</p>'
         for block in post["blocks"]
@@ -233,8 +249,11 @@ def publish(post: dict, images: list[Path]) -> None:
     if year not in years:
         all_posts.extend(year_posts)
 
+    draft_key = post["draftKey"]
+    if any(existing.get("draftKey") == draft_key for existing in all_posts):
+        raise DraftError(f"This draft has already been published (draft key: {draft_key}).")
     if any(existing.get("id") == post["id"] for existing in all_posts):
-        raise DraftError(f"This draft has already been published (id: {post['id']}).")
+        raise DraftError(f"Generated post ID already exists: {post['id']}. Please retry.")
 
     destination_dir = IMAGES_DIR / year
     image_destinations = [ROOT / block["src"] for block in post["blocks"] if block["type"] == "image"]

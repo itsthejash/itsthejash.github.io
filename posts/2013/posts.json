@@ -5,12 +5,24 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/50553492410/mens-pro-race-dutchtown-classic-in-st-louis",
-    "excerpt": [
-      {
-        "text": "Men’s Pro Race @ Dutchtown Classic in St. Louis. MO on 5/12/2013.\n\nFinal sprint with Brad Huff winning the race."
-      }
-    ],
+    "excerpt": "Men’s Pro Race @ Dutchtown Classic in St. Louis. MO on 5/12/2013.\n\nFinal sprint with Brad Huff winni",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Men’s Pro Race @ Dutchtown Classic in St. Louis. MO on 5/12/2013."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Final sprint with Brad Huff winning the race."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2013/50553492410-01.jpg",
@@ -24,12 +36,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/50553289920/cat-45-dutchtown-classic-in-st-louis-mo-on",
-    "excerpt": [
-      {
-        "text": "Cat 4/5 @ Dutchtown Classic in St. Louis, MO on 5/12/2013"
-      }
-    ],
+    "excerpt": "Cat 4/5 @ Dutchtown Classic in St. Louis, MO on 5/12/2013",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Cat 4/5 @ Dutchtown Classic in St. Louis, MO on 5/12/2013"
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2013/50553289920-01.jpg",
@@ -43,12 +59,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/49977113811/horsepower-horsepower",
-    "excerpt": [
-      {
-        "text": "horsepower, horsepower …"
-      }
-    ],
+    "excerpt": "horsepower, horsepower …",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "horsepower, horsepower …"
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2013/49977113811-01.jpg",
@@ -62,12 +82,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/48734818389/bought-my-ticket-for-my-trip-to-the-katy-trail",
-    "excerpt": [
-      {
-        "text": "bought my ticket for my trip to the Katy Trail this summer!"
-      }
-    ],
+    "excerpt": "bought my ticket for my trip to the Katy Trail this summer!",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "bought my ticket for my trip to the Katy Trail this summer!"
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2013/48734818389-01.png",
@@ -81,12 +105,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/48734700438/my-website-traffic-is-weak",
-    "excerpt": [
-      {
-        "text": "my website traffic is weak."
-      }
-    ],
+    "excerpt": "my website traffic is weak.",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "my website traffic is weak."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2013/48734700438-01.png",
@@ -100,12 +128,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/48734532291/a-few-bike-rides-from-this-spring",
-    "excerpt": [
-      {
-        "text": "A few bike rides from this Spring…"
-      }
-    ],
+    "excerpt": "A few bike rides from this Spring…",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "A few bike rides from this Spring…"
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2013/48734532291-01.png",
@@ -119,12 +151,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/46198511071/went-for-a-little-ride-today-wish-i-had-a-sled",
-    "excerpt": [
-      {
-        "text": "went for a little ride today… wish I had a sled."
-      }
-    ],
+    "excerpt": "went for a little ride today… wish I had a sled.",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "went for a little ride today… wish I had a sled."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2013/46198511071-01.jpg",
@@ -148,12 +184,16 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/45309737830/dinner-tonight",
-    "excerpt": [
-      {
-        "text": "Dinner tonight."
-      }
-    ],
+    "excerpt": "Dinner tonight.",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Dinner tonight."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2013/45309737830-01.jpg",
@@ -167,7 +207,7 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/43952131853",
-    "excerpt": [],
+    "excerpt": "",
     "blocks": [
       {
         "type": "image",
