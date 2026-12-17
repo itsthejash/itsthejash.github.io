@@ -1,0 +1,50 @@
+[
+  {
+    "id": "draft-adventuring",
+    "date": "2026-12-16",
+    "type": "photo",
+    "category": "Photo",
+    "title": "Adventuring",
+    "excerpt": [
+      {
+        "text": "Earlier this fall I finally found a dual sport at a price I was willing to pay and picked up this little Honda CRF250L. So far its been a lot of fun and I am enjoying taking it places that the bigger bike (BMW F800GS) doesn't do so well in."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "Earlier this fall I finally found a dual sport at a price I was willing to pay and picked up this little Honda CRF250L. So far its been a lot of fun and I am enjoying taking it places that the bigger bike (BMW F800GS) doesn't do so well in."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "I hauled the bike down to Roaring River and rode around Mark Twain National Forest. Afterwards I even managed to catch a few fish before heading out early before the snow was expected to start."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "The pcitures never do much justice to the terrain, but there were a few sketchy spots on the ride."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "src": "images/posts/2026/adventuring-01.jpg",
+        "alt": "Img 3072"
+      },
+      {
+        "type": "image",
+        "src": "images/posts/2026/adventuring-02.jpg",
+        "alt": "Img 3073"
+      }
+    ]
+  }
+]

@@ -1,1 +1,3 @@
 /preview.html
+/drafts/*
+!/drafts/.gitkeep
