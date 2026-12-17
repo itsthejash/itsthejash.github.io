@@ -28,7 +28,7 @@ python3 scripts/post_draft.py <draft-folder> post
 
 For example, `drafts/weekend-ride/post.txt` can be previewed with `python3 scripts/post_draft.py weekend-ride preview`.
 
-The title is derived from the folder name by replacing separators with spaces and title-casing it. The excerpt is exactly the first 100 characters of the full text, which remains in paragraph blocks without truncation. HTML is displayed as escaped text, not markup. Image alt text and stable image filenames are derived from the draft folder and image filenames. Each publish gets a UUID post ID; a separate stable `draftKey` records the draft folder so repeated attempts are rejected even though IDs are regenerated.
+The title is derived from the folder name by replacing separators with spaces and title-casing it. The excerpt is exactly the first 100 characters of the full text, which remains in paragraph blocks without truncation. HTML is displayed as escaped text, not markup. Image alt text and stable image filenames are derived from the draft folder and image filenames. Each publish gets a UUID post ID; the stable `draftKey` is `drafts/<case-folded-folder-name>`, so repeated attempts are rejected even though IDs are regenerated.
 
 `preview` writes a styled `preview.html` at the repository root and leaves the archive unchanged. This generated file is ignored by Git; open it in a browser to review the post and draft images. `post` uses the current local date, copies images into `images/posts/{year}/`, appends the post to `posts/{year}/posts.json` in newest-first order, and updates `posts/index.json` if the year is new.
 
