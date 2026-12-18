@@ -1,15 +1,11 @@
 [
   {
-    "id": "draft-adventuring",
+    "id": "6c37a471-24cd-46c3-a285-a6c861048b8d",
     "date": "2026-12-16",
     "type": "photo",
     "category": "Photo",
     "title": "Adventuring",
-    "excerpt": [
-      {
-        "text": "Earlier this fall I finally found a dual sport at a price I was willing to pay and picked up this little Honda CRF250L. So far its been a lot of fun and I am enjoying taking it places that the bigger bike (BMW F800GS) doesn't do so well in."
-      }
-    ],
+    "excerpt": "Earlier this fall I finally found a dual sport at a price I was willing to pay and picked up this li",
     "blocks": [
       {
         "type": "paragraph",
@@ -45,6 +41,7 @@
         "src": "images/posts/2026/adventuring-02.jpg",
         "alt": "Img 3073"
       }
-    ]
+    ],
+    "draftKey": "drafts/adventuring"
   }
 ]

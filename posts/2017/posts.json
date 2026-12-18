@@ -5,12 +5,24 @@
     "type": "photo",
     "category": "Photo",
     "sourceUrl": "https://jash.me/post/159997628052/a-year-ago-i-guess-its-better-late-than-never",
-    "excerpt": [
-      {
-        "text": "A year ago…\n\nI guess its better late than never. Did some bikepacking with a friend in the Hoosier National Forest in Indiana."
-      }
-    ],
+    "excerpt": "A year ago…\n\nI guess its better late than never. Did some bikepacking with a friend in the Hoosier N",
     "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "A year ago…"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "I guess its better late than never. Did some bikepacking with a friend in the Hoosier National Forest in Indiana."
+          }
+        ]
+      },
       {
         "type": "image",
         "src": "images/posts/2017/159997628052-01.jpg",
